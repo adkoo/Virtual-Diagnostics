@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated artefacts (not distributed with this repo)
+data/
+Data/
+Models/
+models/
+Results/
+results/
+Plots/
+plots/
+*.mat
+*.npy
+*.h5
+*.keras
+*.joblib
+
+# macOS
+.DS_Store

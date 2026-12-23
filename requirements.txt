@@ -1,0 +1,14 @@
+# Core (also declared in pyproject.toml; `pip install -e .` installs these)
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.12
+tqdm
+# Notebooks
+jupyter
+bokeh
+seaborn
+scikit-image
+joblib

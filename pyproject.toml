@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vd"
+version = "1.0.0"
+description = "Neural-network virtual diagnostics for electron-beam longitudinal properties (LCLS, LCLS-II, FACET-II)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Adi Hanuka" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "tensorflow>=2.12",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "bokeh", "seaborn", "scikit-image", "joblib"]
+
+[tool.setuptools]
+packages = ["vd"]
