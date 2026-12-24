@@ -5,6 +5,7 @@ Authors: Adi Hanuka, Claudio Emma
 
 import os
 
+import matplotlib
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -112,7 +113,18 @@ def plot_model_history(history):
     plt.xlabel('epoch')
     plt.legend(['train', 'validation'], loc='upper left')
     plt.tight_layout()
-    plt.show()
+    show_if_interactive()
+
+
+def show_if_interactive():
+    """Show the current figure in notebooks and interactive sessions only.
+
+    Called during training: in a plain script, ``plt.show()`` with a GUI backend
+    would block until the window is closed. There the figure is left open so the
+    caller can save or show it.
+    """
+    if matplotlib.is_interactive():
+        plt.show()
 # Plotting the pv data from scandata structure 
 
 def plot_training_data(X):

@@ -27,7 +27,7 @@ from tensorflow import keras
 from tensorflow.keras import layers
 from tqdm import tqdm
 
-from .spec_utils import plot_model_history
+from .spec_utils import plot_model_history, show_if_interactive
 
 random.seed(777)
 
@@ -222,7 +222,7 @@ class VD:
             plt.ylabel("error")
             plt.xlabel("MC samples")
             plt.title("test score for different number of averaged forward passes in MC dropout", fontsize=12)
-            plt.show()
+            show_if_interactive()
 
             return self.mc_mean, mc_std, mc_predictions
 
